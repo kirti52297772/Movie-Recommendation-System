@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Recommendation System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <div class="background-banner" style="background-image: url('{{ backdrop_url }}');"></div>
+  <div class="background-overlay"></div>
+
+  <div class="page-shell">
+    <section class="hero">
+      <h1 class="hero-title">MovieStream</h1>
+      <p class="hero-tagline">Recommendations for {{ selected_movie | default('your next favorite film') | e }}</p>
+
+      <div class="search-panel">
+        <div class="search-container">
+          <input
+            type="text"
+            id="movie_search"
+            placeholder="Search for a movie..."
+            autocomplete="off"
+          />
+          <div class="suggestions" id="suggestions"></div>
+        </div>
+      </div>
+
+      <div class="loading" id="loading">Loading recommendations...</div>
+    </section>
+
+    {% if error %}
+      <div class="error">{{ error }}</div>
+    {% endif %}
+
+    {% if not recommendations and not error %}
+      <div class="no-recommendations">
+        <h3>🎬 Welcome to MovieStream!</h3>
+        <p>Search for a movie above to get AI-powered recommendations based on your favorite films.</p>
+        <p>Type a movie like "Coco", "Inception", or "The Godfather" to get started.</p>
+      </div>
+    {% endif %}
+
+    {% if recommendations %}
+      <div class="movie-grid">
+        {% for item in recommendations %}
+          <div class="movie-card">
+            <img
+              src="{{ item.poster }}"
+              alt="{{ item.title | e }} poster"
+              onerror="this.onerror=null;this.src='https://via.placeholder.com/500x750/333333/ffffff?text=No+Image';this.style.filter='none';"
+              loading="lazy"
+            />
+            <div class="movie-info">
+              <div class="movie-title">{{ item.title | e }}</div>
+              <div class="movie-details">
+                <span class="rating"><span class="star">★</span> {{ item.rating }}</span>
+                <span class="year"><span class="calendar">📅</span> {{ item.year }}</span>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('movie_search');
+    const suggestionsDiv = document.getElementById('suggestions');
+    const loadingDiv = document.getElementById('loading');
+    let debounceTimer;
+
+    searchInput.addEventListener('input', function() {
+      clearTimeout(debounceTimer);
+      const query = this.value.trim();
+      if (query.length < 2) {
+        suggestionsDiv.style.display = 'none';
+        return;
+      }
+      debounceTimer = setTimeout(() => fetchSuggestions(query), 300);
+    });
+
+    searchInput.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        submitSearch();
+      }
+    });
+
+    function fetchSuggestions(query) {
+      fetch(`/autocomplete?q=${encodeURIComponent(query)}`)
+        .then(response => response.json())
+        .then(data => {
+          suggestionsDiv.innerHTML = '';
+          if (data.length > 0) {
+            data.forEach(title => {
+              const div = document.createElement('div');
+              div.className = 'suggestion-item';
+              div.textContent = title;
+              div.addEventListener('click', () => {
+                searchInput.value = title;
+                suggestionsDiv.style.display = 'none';
+                submitSearch();
+              });
+              suggestionsDiv.appendChild(div);
+            });
+            suggestionsDiv.style.display = 'block';
+          } else {
+            suggestionsDiv.style.display = 'none';
+          }
+        })
+        .catch(error => console.error('Error fetching suggestions:', error));
+    }
+
+    function submitSearch() {
+      const form = document.createElement('form');
+      form.method = 'POST';
+      form.action = '/';
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = 'movie_title';
+      input.value = searchInput.value.trim();
+      form.appendChild(input);
+      document.body.appendChild(form);
+      loadingDiv.classList.add('active');
+      form.submit();
+    }
+
+    document.addEventListener('click', function(e) {
+      if (!searchInput.contains(e.target) && !suggestionsDiv.contains(e.target)) {
+        suggestionsDiv.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

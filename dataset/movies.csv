@@ -1,0 +1,101 @@
+id,title,genre,overview,poster_url
+1,The Shawshank Redemption,Drama,"Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg
+2,The Godfather,Crime,"The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg
+3,The Dark Knight,Action,"When the Joker wreaks havoc on Gotham, Batman faces his greatest test.",https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg
+4,Pulp Fiction,Crime,"The lives of two mob hitmen, a boxer, and others intertwine in tales of violence and redemption.",https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg
+5,Forrest Gump,Drama,"A simple man witnesses and influences several historical events in America.",https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg
+6,Inception,Action,"A thief enters dreams to steal secrets but is given a task to plant an idea.",https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg
+7,The Matrix,Action,"A hacker discovers reality is a simulation and joins a rebellion.",https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg
+8,Interstellar,Adventure,"Explorers travel through a wormhole to save humanity.",https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg
+9,The Lord of the Rings: The Fellowship of the Ring,Adventure,"A hobbit begins a journey to destroy a powerful ring.",https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg
+10,Star Wars: Episode IV - A New Hope,Adventure,"A farm boy joins a rebellion to save the galaxy.",https://image.tmdb.org/t/p/w500/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg
+11,The Silence of the Lambs,Thriller,"An FBI trainee seeks help from a cannibal killer.",https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg
+12,Fight Club,Drama,"An underground fight club evolves into chaos.",https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg
+13,Schindler's List,Drama,"A businessman saves Jews during the Holocaust.",https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg
+14,Gladiator,Action,"A Roman general seeks revenge.",https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg
+15,The Avengers,Action,"Heroes unite to save Earth from Loki.",https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg
+16,Joker,Crime,"A failed comedian descends into madness.",https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg
+17,Parasite,Thriller,"Class divide leads to unexpected consequences.",https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg
+18,Whiplash,Drama,"A drummer faces a ruthless instructor.",https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg
+19,The Prestige,Drama,"Two magicians compete for supremacy.",https://image.tmdb.org/t/p/w500/tRNlZbgNCXqR2exs5GjUg6ZKJa.jpg
+20,The Departed,Crime,"An undercover cop hunts a mole.",https://image.tmdb.org/t/p/w500/nT97ifFYy0lQ9GZ0H1ZRqEhQbw.jpg
+21,The Green Mile,Drama,"A prison guard meets a man with supernatural powers.",https://image.tmdb.org/t/p/w500/velWPhVMQeQKcxggNEU8YmIo52R.jpg
+22,Se7en,Crime,"Detectives hunt a killer using deadly sins.",https://image.tmdb.org/t/p/w500/69Sns8SuOaZr6n7VCzj9oSxNqdx.jpg
+23,Goodfellas,Crime,"A mobster's life story unfolds.",https://image.tmdb.org/t/p/w500/aKuFiU82s5ISJpGZp7YkIr3kCU.jpg
+24,The Lion King,Animation,"A lion prince reclaims his throne.",https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg
+25,Titanic,Romance,"A love story aboard a doomed ship.",https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg
+26,The Social Network,Drama,"The rise of Facebook and its founder.",https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg
+27,Black Swan,Thriller,"A dancer struggles with perfection and sanity.",https://image.tmdb.org/t/p/w500/hqh5O4KssfJWI62HGAgrjHXbxhD.jpg
+28,The Wolf of Wall Street,Comedy,"A stockbroker rises and falls.",https://image.tmdb.org/t/p/w500/34m2tygAYBGqA9MXKhRDtzYd3MR.jpg
+29,Shutter Island,Thriller,"A marshal investigates a mental asylum.",https://image.tmdb.org/t/p/w500/4GDy0PHYX3VRXUtwK5ysFbgEKkN.jpg
+30,The Revenant,Adventure,"A man survives the wilderness seeking revenge.",https://image.tmdb.org/t/p/w500/oXUWEc5i3wYyFnL1Ycu8XaMKd3X.jpg
+31,Mad Max: Fury Road,Action,"Survivors escape a tyrant in a desert.",https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg
+32,Django Unchained,Western,"A freed slave rescues his wife.",https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg
+33,Inglourious Basterds,War,"Soldiers plot to kill Nazi leaders.",https://image.tmdb.org/t/p/w500/7sfbEnaARXDDhKm0CZ7D7LC6raQ.jpg
+34,1917,War,"Two soldiers deliver a life-saving message.",https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg
+35,Spider-Man: Into the Spider-Verse,Animation,"A teen becomes Spider-Man.",https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg
+36,Your Name,Animation,"Two teens mysteriously swap lives.",https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+37,Spirited Away,Animation,"A girl enters a magical world.",https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg
+38,The Notebook,Romance,"A love story across years.",https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cT3zjuItS5v0yS15.jpg
+39,La La Land,Romance,"Artists fall in love while chasing dreams.",https://image.tmdb.org/t/p/w500/uDO8zWDhphv92crDa0r10IR5b28.jpg
+40,Knives Out,Comedy,"A detective investigates a murder.",https://image.tmdb.org/t/p/w500/8AZAnusBVjI8aFyNwrTnl0J8hx8.jpg
+41,Dunkirk,War,"Soldiers are evacuated during WWII.",https://image.tmdb.org/t/p/w500/fbI0nMM9fNRDqJEElqKbeY31BOa.jpg
+42,Saving Private Ryan,War,"Soldiers search for a paratrooper.",https://image.tmdb.org/t/p/w500/6XFSLH7WGVX8tnUbmGCNHC0G0gL.jpg
+43,The Pursuit of Happyness,Drama,"A man struggles to build a better life for his son.",https://image.tmdb.org/t/p/w500/6VuG3x5Z6fUkJ6GfV3lNzH8zYsx.jpg
+44,A Beautiful Mind,Drama,"A mathematician battles schizophrenia.",https://image.tmdb.org/t/p/w500/zwzWCmH72OSC9NA0ipoqw5Zjya8.jpg
+45,The Imitation Game,Biography,"Alan Turing cracks Enigma code.",https://image.tmdb.org/t/p/w500/noUp0XOqIcmgefRnRZa1nhtRvWO.jpg
+46,Edge of Tomorrow,Sci-Fi,"A soldier relives the same day in war.",https://image.tmdb.org/t/p/w500/tZx0R3pRZ9FZ8rJpG9zM7dHc4PZ.jpg
+47,Her,Romance,"A man falls in love with an AI system.",https://image.tmdb.org/t/p/w500/yk4J4aewWYNiBhD49WD7UaBBn37.jpg
+48,Howl's Moving Castle,Animation,"A young woman cursed with old age seeks help from a wizard.",https://image.tmdb.org/t/p/w500/TkTPELv4kC3u1lkloush8skOjE.jpg
+49,Pride and Prejudice,Romance,"Elizabeth Bennet navigates love and societal expectations.",https://image.tmdb.org/t/p/w500/vxnGH9tLIGO3W92atNMT84GJbFh.jpg
+50,The Fault in Our Stars,Romance,"Two teens with illness fall in love.",https://image.tmdb.org/t/p/w500/Zt3p5PvJkx3JuqKX3rXkP1Q6VaM.jpg
+51,Bridesmaids,Comedy,"A woman struggles while planning her friend's wedding.",https://image.tmdb.org/t/p/w500/kqjEMsMR2owt4u4kISyKvjd0sJT.jpg
+52,Superbad,Comedy,"Two teens try to enjoy their last days before college.",https://image.tmdb.org/t/p/w500/i4zcAm6E0AkAL6W720pPw2LWiUF.jpg
+53,The Grand Budapest Hotel,Comedy,"A hotel concierge gets involved in a mystery.",https://image.tmdb.org/t/p/w500/HN7KHMjf70H2K0dqzJeEJLcPmqV.jpg
+54,True Grit,Western,"A young girl seeks revenge for her father's murder.",https://image.tmdb.org/t/p/w500/5sKnJjYUhF3isKbMmHyKnEZm4YN.jpg
+55,3:10 to Yuma,Western,"A farmer escorts a criminal to justice.",https://image.tmdb.org/t/p/w500/9e2y6780wrwqEHvVIGDkPixRich.jpg
+56,Butch Cassidy and the Sundance Kid,Western,"Two outlaws flee after robberies.",https://image.tmdb.org/t/p/w500/eJ0Ppn0CWqsZX8WgMSf0zDvPWZT.jpg
+57,Once Upon a Time in the West,Western,"A mysterious stranger protects a widow.",https://image.tmdb.org/t/p/w500/nCaXxXvyWIpQwn6qSmspUHZ0PVo.jpg
+58,Fury,War,"A tank crew fights in WWII.",https://image.tmdb.org/t/p/w500/2XHC7Z7wjRYYlO9mqWk0qZfXYFn.jpg
+59,The Bridge on the River Kwai,War,"Prisoners build a railway bridge during war.",https://image.tmdb.org/t/p/w500/fVzXjlEPIvqWI79ormhBXGS71NS.jpg
+60,Prisoners,Thriller,"A father takes matters into his own hands.",https://image.tmdb.org/t/p/w500/yAhqW57pwMAsLkT6NWCk4yBVXwm.jpg
+61,The Irishman,Crime,"A mob hitman reflects on his life.",https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9D6KZpBsAikw.jpg
+62,Once Upon a Time in Hollywood,Comedy,"Actors navigate Hollywood in 1969.",https://image.tmdb.org/t/p/w500/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg
+63,Marriage Story,Drama,"A couple goes through a painful divorce.",https://image.tmdb.org/t/p/w500/pZekG6xabTmZxjmYw10wN84Hp8d.jpg
+64,Jumanji: Welcome to the Jungle,Adventure,"Teens enter a video game world.",https://image.tmdb.org/t/p/w500/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg
+65,The Hateful Eight,Western,"Strangers take shelter during a storm.",https://image.tmdb.org/t/p/w500/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg
+66,The Usual Suspects,Crime,"A survivor tells a twisted story.",https://image.tmdb.org/t/p/w500/9IWlGf9ZjENrJiWy0FucqzuWJ3x.jpg
+67,The Curious Case of Benjamin Button,Drama,"A man ages in reverse.",https://image.tmdb.org/t/p/w500/26wEWZYt6yJkwRVkjcbwJEFh9IS.jpg
+68,The Truman Show,Drama,"A man discovers his life is a TV show.",https://image.tmdb.org/t/p/w500/kPkiOKRxbz5p4jZ9kB4f1FJd1gH.jpg
+69,Dead Poets Society,Drama,"An English teacher inspires students.",https://image.tmdb.org/t/p/w500/3Ri2GReavq6RvRmqyFjP6cK1d3B.jpg
+70,Cast Away,Adventure,"A man survives on a deserted island.",https://image.tmdb.org/t/p/w500/6aI6rY0J8Yx3b7M9q7n1Z0gkQ2r.jpg
+71,The Terminator,Sci-Fi,"A cyborg assassin travels back in time.",https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg
+72,Blade Runner,Sci-Fi,"A cop hunts rogue androids.",https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg
+73,Alien,Sci-Fi,"A crew encounters a deadly alien.",https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg
+74,The Exorcist,Horror,"A girl is possessed by a demon.",https://image.tmdb.org/t/p/w500/4ucLGcXVVSVnsfkGtbLY4XAius8.jpg
+75,Get Out,Horror,"A man uncovers a disturbing secret.",https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg
+76,A Quiet Place,Horror,"A family survives in silence.",https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg
+77,The Conjuring,Horror,"Paranormal investigators help a family.",https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg
+78,It,Horror,"Kids battle a terrifying clown.",https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg
+79,Doctor Strange,Action,"A surgeon learns mystic arts.",https://image.tmdb.org/t/p/w500/4PiiNGXj1KENTmCBHeN6Mskj2Fq.jpg
+80,Logan,Action,"An aging Wolverine protects a girl.",https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg
+81,John Wick,Action,"A hitman seeks revenge.",https://image.tmdb.org/t/p/w500/5vHssUeVe25bMrof1HyaPyWgaP.jpg
+82,The Bourne Identity,Action,"A man with amnesia uncovers his identity.",https://image.tmdb.org/t/p/w500/aIfyNtHc3hU8zJdYtYz3rY2Q3zX.jpg
+83,Mission: Impossible,Action,"An agent uncovers a conspiracy.",https://image.tmdb.org/t/p/w500/sG6nR0i2ZLxztF6pXn0h4l2FJpG.jpg
+84,The Hangover,Comedy,"Friends retrace wild events after a party.",https://image.tmdb.org/t/p/w500/uluhlXubGu1VxU63X9VHCLWDAYP.jpg
+85,Step Brothers,Comedy,"Two adults act like kids after becoming siblings.",https://image.tmdb.org/t/p/w500/8n9JZz6J8qZ4b8T8H6F4M0s8zJd.jpg
+86,Mean Girls,Comedy,"A girl navigates high school cliques.",https://image.tmdb.org/t/p/w500/2ZkuQXvVhhZz0vL8x4tG6Qv7FhF.jpg
+87,The Intern,Comedy,"A senior intern joins a startup.",https://image.tmdb.org/t/p/w500/5v1n6Z6rZzZ6Y0Z6Y0Z6Y0Z6Y0Z.jpg
+88,Coco,Animation,"A boy explores the Land of the Dead.",https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg
+89,Up,Animation,"An old man flies his house with balloons.",https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg
+90,Toy Story,Animation,"Toys come to life when humans leave.",https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg
+91,Frozen,Animation,"A queen with ice powers isolates herself.",https://image.tmdb.org/t/p/w500/kgwjIb2JDHRhNk13lmSxiClFjVk.jpg
+92,Moana,Animation,"A girl sails to save her island.",https://image.tmdb.org/t/p/w500/4JeeZqvYpZcGkz9oW7a6o4w2X0c.jpg
+93,Zootopia,Animation,"A rabbit cop solves a mystery.",https://image.tmdb.org/t/p/w500/sM33SANp9z6rXW8Itn7NnG1GOEs.jpg
+94,The Incredibles,Animation,"A superhero family saves the world.",https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg
+95,Ratatouille,Animation,"A rat becomes a chef.",https://image.tmdb.org/t/p/w500/npHNjldbeTHdKKw28bJKs7lzqzj.jpg
+96,Finding Nemo,Animation,"A fish searches for his son.",https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg
+97,Wall-E,Animation,"A robot cleans Earth and finds love.",https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg
+98,Inside Out,Animation,"A girl's emotions guide her life.",https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg
+99,Soul,Animation,"A musician explores the meaning of life.",https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg
+100,Luca,Animation,"A boy experiences a summer adventure.",https://image.tmdb.org/t/p/w500/jTswp6KyDYKtvC52GbHagrZbGvD.jpg
